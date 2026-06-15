@@ -1,0 +1,53 @@
+[
+  {
+    "id": 7001,
+    "name": "Smoke Dragon pit below setpoint",
+    "type": "metric alert",
+    "query": "avg(last_5m):avg:smoker.probe.temp_f{host:smoke-dragon-pi,probe:food} < 210",
+    "overall_state": "Alert",
+    "message": "Pit below setpoint. Notify @pagerduty-bbq",
+    "tags": [
+      "host:smoke-dragon-pi",
+      "app:smoker"
+    ],
+    "modified": "2026-10-28T04:35:00Z"
+  },
+  {
+    "id": 7002,
+    "name": "Smoke Dragon lid-open detector (retired)",
+    "type": "metric alert",
+    "query": "avg(last_5m):diff(avg:smoker.probe.temp_f{host:smoke-dragon-pi}) < -40",
+    "overall_state": "OK",
+    "message": "muted",
+    "tags": [
+      "host:smoke-dragon-pi",
+      "muted:true",
+      "retired:true"
+    ],
+    "modified": "2026-07-01T00:00:00Z"
+  },
+  {
+    "id": 7003,
+    "name": "smoke-dragon-pi disk usage",
+    "type": "metric alert",
+    "query": "avg(last_15m):system.disk.in_use{host:smoke-dragon-pi} > 0.9",
+    "overall_state": "OK",
+    "message": "disk ok",
+    "tags": [
+      "host:smoke-dragon-pi"
+    ],
+    "modified": "2026-10-20T00:00:00Z"
+  },
+  {
+    "id": 7004,
+    "name": "smoke-dragon-pi SoC temp",
+    "type": "metric alert",
+    "query": "avg(last_5m):system.temp{host:smoke-dragon-pi} > 80",
+    "overall_state": "OK",
+    "message": "soc ok",
+    "tags": [
+      "host:smoke-dragon-pi"
+    ],
+    "modified": "2026-10-20T00:00:00Z"
+  }
+]

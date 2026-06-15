@@ -1,0 +1,122 @@
+[
+  {
+    "id": "SEN-0",
+    "shortId": "UE-100",
+    "title": "Assertion failed: FMallocBinned",
+    "culprit": "Engine/Source/Runtime",
+    "level": "warning",
+    "status": "unresolved",
+    "count": 359,
+    "firstSeen": "2026-10-10T00:00:00Z",
+    "lastSeen": "2026-10-27T00:00:00Z",
+    "project": "unreal-core"
+  },
+  {
+    "id": "SEN-1",
+    "shortId": "UE-101",
+    "title": "GC spike on level load",
+    "culprit": "Engine/Source/Runtime",
+    "level": "error",
+    "status": "unresolved",
+    "count": 100,
+    "firstSeen": "2026-10-10T00:00:00Z",
+    "lastSeen": "2026-10-27T00:00:00Z",
+    "project": "unreal-core"
+  },
+  {
+    "id": "SEN-2",
+    "shortId": "UE-102",
+    "title": "Assertion failed: FMallocBinned",
+    "culprit": "Engine/Source/Runtime",
+    "level": "error",
+    "status": "unresolved",
+    "count": 498,
+    "firstSeen": "2026-10-10T00:00:00Z",
+    "lastSeen": "2026-10-27T00:00:00Z",
+    "project": "unreal-core"
+  },
+  {
+    "id": "SEN-3",
+    "shortId": "UE-103",
+    "title": "NullRef in RenderGraph",
+    "culprit": "Engine/Source/Runtime",
+    "level": "error",
+    "status": "unresolved",
+    "count": 385,
+    "firstSeen": "2026-10-10T00:00:00Z",
+    "lastSeen": "2026-10-27T00:00:00Z",
+    "project": "unreal-core"
+  },
+  {
+    "id": "SEN-4",
+    "shortId": "UE-104",
+    "title": "Assertion failed: FMallocBinned",
+    "culprit": "Engine/Source/Runtime",
+    "level": "error",
+    "status": "unresolved",
+    "count": 28,
+    "firstSeen": "2026-10-10T00:00:00Z",
+    "lastSeen": "2026-10-27T00:00:00Z",
+    "project": "unreal-core"
+  },
+  {
+    "id": "SEN-5",
+    "shortId": "UE-105",
+    "title": "GC spike on level load",
+    "culprit": "Engine/Source/Runtime",
+    "level": "error",
+    "status": "unresolved",
+    "count": 32,
+    "firstSeen": "2026-10-10T00:00:00Z",
+    "lastSeen": "2026-10-27T00:00:00Z",
+    "project": "unreal-core"
+  },
+  {
+    "id": "SEN-6",
+    "shortId": "UE-106",
+    "title": "NullRef in RenderGraph",
+    "culprit": "Engine/Source/Runtime",
+    "level": "error",
+    "status": "unresolved",
+    "count": 38,
+    "firstSeen": "2026-10-10T00:00:00Z",
+    "lastSeen": "2026-10-27T00:00:00Z",
+    "project": "unreal-core"
+  },
+  {
+    "id": "SEN-7",
+    "shortId": "UE-107",
+    "title": "NullRef in RenderGraph",
+    "culprit": "Engine/Source/Runtime",
+    "level": "error",
+    "status": "unresolved",
+    "count": 209,
+    "firstSeen": "2026-10-10T00:00:00Z",
+    "lastSeen": "2026-10-27T00:00:00Z",
+    "project": "unreal-core"
+  },
+  {
+    "id": "SEN-8",
+    "shortId": "UE-108",
+    "title": "NullRef in RenderGraph",
+    "culprit": "Engine/Source/Runtime",
+    "level": "error",
+    "status": "unresolved",
+    "count": 299,
+    "firstSeen": "2026-10-10T00:00:00Z",
+    "lastSeen": "2026-10-27T00:00:00Z",
+    "project": "unreal-core"
+  },
+  {
+    "id": "SEN-9",
+    "shortId": "UE-109",
+    "title": "NullRef in RenderGraph",
+    "culprit": "Engine/Source/Runtime",
+    "level": "error",
+    "status": "unresolved",
+    "count": 217,
+    "firstSeen": "2026-10-10T00:00:00Z",
+    "lastSeen": "2026-10-27T00:00:00Z",
+    "project": "unreal-core"
+  }
+]

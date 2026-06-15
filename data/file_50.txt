@@ -1,0 +1,4 @@
+history snippet
+cd ~/smoker
+python read_probes.py
+git status

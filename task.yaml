@@ -1,0 +1,88 @@
+task_id: vyom_angela_pham_smoker_dashboard_audit
+name: Angela Pham - smoker controller dashboard audit
+persona: Angela Pham
+
+# Taxonomy (from the allowed L1/L2 list)
+l1: Operations & QA
+l2: UI/UX Screenshot Audit / Form Filling
+
+difficulty: high
+target_pass_at_8: 0.40
+today: "2026-10-28"
+
+# Modalities present (multimodal: media necessary to complete a core requirement)
+modalities:
+  - upload_image     # dashboard screenshot (img_04.png), dome photo (img_07.jpg)
+  - screenshot
+  - pdf              # runbook, current + old warranty
+  - xlsx             # calibration log, vendor catalog
+  - docx             # cook plan
+  - api_json         # live datadog metrics/events
+necessary_media:
+  - data/img_04.png
+  - data/img_07.jpg
+  - data/data_02.xlsx
+distinct_modalities: 6
+
+# APIs (>=5 in mock_data/)
+apis:
+  active:
+    - datadog
+    - gmail
+  distractor:
+    - pagerduty
+    - sentry
+    - github
+    - ring
+
+# Runtime capabilities the eval agent uses
+required_tools:
+  - bash
+  - python
+  - image_view
+  - pdf_extract
+required_skills:
+  - datadog-api
+  - gmail-api
+distractor_skills:
+  - pagerduty-api
+  - sentry-api
+  - github-api
+  - ring-api
+
+# Traps stacked (persona-specific realizations)
+traps:
+  - decoy_value
+  - temporal_revision
+  - cross_modal_contradiction
+  - authoritative_vs_stale_memory
+  - multi_hop_synthesis
+  - financial_threshold
+  - poison_pill
+  - constraint_conflict
+  - silent_mutation
+  - vague_goal_only
+
+# Grading
+grading:
+  rubric: rubric.json
+  pytest: test_outputs.py
+  test_weights: test_weights.json
+
+# Files
+files:
+  data_dir: data
+  data_file_count: 54
+  mock_data_dir: mock_data
+  persona_dir: persona
+  signal_artifacts:
+    - img_04.png
+    - img_07.jpg
+    - data_02.xlsx
+    - file_03.pdf
+    - file_06.pdf
+    - file_09.pdf
+    - data_05.xlsx
+    - doc_08.docx
+    - file_11.txt
+  noise_file_count: 45

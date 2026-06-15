@@ -1,0 +1,4 @@
+controller firmware release notes v1.8 (older)
+- ui tweaks
+- bugfixes
+no warranty or pricing info here

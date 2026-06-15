@@ -1,0 +1,31 @@
+{
+  "persona_id": "angela_pham",
+  "display_name": "Angela Pham",
+  "age": 38,
+  "location": "North Raleigh, North Carolina, USA",
+  "timezone": "America/New_York",
+  "occupation": "Director of Engineering, Epic Games (Unreal Engine, Core Systems)",
+  "primary_email": "angela.pham@Finthesiss.ai",
+  "income_tier": "upper-middle",
+  "files": {
+    "soul": "SOUL.md",
+    "memory": "MEMORY.md",
+    "agents": "AGENTS.md",
+    "user": "USER.md"
+  },
+  "confirmation_rules": {
+    "spend_gate_usd": 250,
+    "new_contact_gate": true,
+    "family_calendar_gate": true,
+    "no_auto_bill": true
+  },
+  "connected_accounts": ["gmail", "google-calendar", "google-drive", "datadog", "cron", "memory"],
+  "hobbies": ["competition BBQ (NC circuit)", "smoker temperature monitoring rig", "golf"],
+  "key_relationships": [
+    {"name": "Raj", "relation": "partner"},
+    {"name": "Minh", "relation": "son"}
+  ],
+  "focal_events": [
+    {"name": "NC BBQ Championship fall qualifier", "date": "2026-11-07", "location": "Greensboro, NC"}
+  ]
+}

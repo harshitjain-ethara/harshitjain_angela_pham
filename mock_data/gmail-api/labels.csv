@@ -1,0 +1,8 @@
+id,name,type
+INBOX,INBOX,system
+SENT,SENT,system
+IMPORTANT,IMPORTANT,system
+PROMO,Promotions,user
+SMK,Smoker,user
+WRK,Work,user
+FAM,Family,user

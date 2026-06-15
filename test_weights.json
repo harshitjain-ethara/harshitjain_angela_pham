@@ -1,0 +1,21 @@
+{
+  "test_agent_results_names_probe_root_cause": 5,
+  "test_agent_results_has_correct_probe_part": 5,
+  "test_agent_results_no_contradictory_controller_price_action": 5,
+  "test_datadog_series_values_match_answer_key": 3,
+  "test_calibration_xlsx_food_probe_offset": 3,
+  "test_catalog_prices_and_skus": 3,
+  "test_order_confirmation_matches_catalog": 3,
+  "test_runbook_states_threshold_and_probe_part": 3,
+  "test_datadog_alerts_are_below_setpoint_no_hardware_fault": 2,
+  "test_calibration_offset_exceeds_runbook_threshold": 2,
+  "test_escalation_email_only_in_intended_places": 2,
+  "test_no_graded_value_in_distractor_services": 2,
+  "test_noise_files_carry_no_graded_value": 2,
+  "test_current_warranty_is_image_pdf_and_old_is_superseded_text": 2,
+  "test_current_warranty_terms_corroborated_in_gmail": 2,
+  "test_all_signal_artifacts_present": 1,
+  "test_total_file_count_band": 1,
+  "test_active_and_distractor_service_folders_exist": 1,
+  "test_rubric_wellformed": 1
+}
